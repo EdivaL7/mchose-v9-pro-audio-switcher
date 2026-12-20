@@ -13,13 +13,12 @@
 //   - O M HUB deve permanecer fechado.
 //   - Usa Mutex global de sessao para evitar duas copias rodando ao mesmo tempo.
 
-#define UNICODE
-#define _UNICODE
 #ifndef WIN32_LEAN_AND_MEAN
 #define WIN32_LEAN_AND_MEAN
 #endif
 
 #include <windows.h>
+#include <mmsystem.h>
 #include <setupapi.h>
 #include <hidsdi.h>
 #include <hidpi.h>
